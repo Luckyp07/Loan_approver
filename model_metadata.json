@@ -1,0 +1,66 @@
+{
+  "model_type": "Random Forest Classifier",
+  "accuracy": 0.98,
+  "auc_roc": 0.9643,
+  "cv_accuracy_mean": 0.984,
+  "cv_accuracy_std": 0.0073,
+  "features": [
+    "Gender",
+    "Married",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Property_Area"
+  ],
+  "label_encodings": {
+    "Gender": {
+      "Female": 0,
+      "Male": 1
+    },
+    "Married": {
+      "No": 0,
+      "Yes": 1
+    },
+    "Dependents": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3+": 3
+    },
+    "Education": {
+      "Graduate": 0,
+      "Not Graduate": 1
+    },
+    "Self_Employed": {
+      "No": 0,
+      "Yes": 1
+    },
+    "Property_Area": {
+      "Rural": 0,
+      "Semiurban": 1,
+      "Urban": 2
+    }
+  },
+  "target_classes": {
+    "0": "N",
+    "1": "Y"
+  },
+  "feature_importances": {
+    "Credit_History": 0.8153,
+    "ApplicantIncome": 0.0483,
+    "LoanAmount": 0.0451,
+    "CoapplicantIncome": 0.0275,
+    "Loan_Amount_Term": 0.0177,
+    "Property_Area": 0.0146,
+    "Education": 0.008,
+    "Dependents": 0.0074,
+    "Married": 0.0058,
+    "Gender": 0.0051,
+    "Self_Employed": 0.0051
+  }
+}
